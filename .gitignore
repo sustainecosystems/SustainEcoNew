@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output (published to the gh-pages branch, not committed to main)
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Internal source documents — kept local, not published.
+# They contain designer notes, [TO CONFIRM] facts and client details.
+SustainEco Website and Brand Content Document.docx
+SustainEco Draft Website.html
+
+# Unused assets — client logos awaiting written permission, plus headshots.
+unused-assets/

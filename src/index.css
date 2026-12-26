@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------
+   SustainEco palette — taken from "SustainEco Draft Website.html"
+   --g9 #0B3F33  --g8 #0F5A47  --g6 #1B8A5A  --g4 #7CC36A
+   --g1 #EAF5EF  --g0 #F5FAF7  --amb #F2B233 --blue #2C7FB8
+   --ink #14241E --mut #53645C --line #DCE7E1
+   --------------------------------------------------------------- */
+@theme {
+  --color-brand-900: #0B3F33;
+  --color-brand-800: #0F5A47;
+  --color-brand-700: #13704F;
+  --color-brand-600: #1B8A5A;
+  --color-brand-400: #7CC36A;
+  --color-brand-300: #9EDB8E;
+  --color-brand-100: #EAF5EF;
+  --color-brand-50:  #F5FAF7;
+
+  --color-amber-accent: #F2B233;
+  --color-sky-accent:   #2C7FB8;
+
+  --color-ink:   #14241E;
+  --color-muted: #53645C;
+  --color-line:  #DCE7E1;
+
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+  --radius-card: 14px;
+}
+
+:root {
+  --g9: #0B3F33;
+  --g8: #0F5A47;
+  --g6: #1B8A5A;
+  --g4: #7CC36A;
+  --g1: #EAF5EF;
+  --g0: #F5FAF7;
+  --amb: #F2B233;
+  --blue: #2C7FB8;
+  --ink: #14241E;
+  --mut: #53645C;
+  --line: #DCE7E1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Gradients used by the hero, stats band and CTA */
+.bg-brand-hero {
+  background-image: linear-gradient(135deg, var(--g9), var(--g8) 55%, #13704F);
+}
+
+.bg-brand-cta {
+  background-image: linear-gradient(120deg, var(--g8), var(--g6));
+}
+
+/* Dashed "photo placeholder" block from the draft, kept for slots
+   where no approved photograph exists yet. */
+.ph-block {
+  background: repeating-linear-gradient(45deg, #E3EFE8, #E3EFE8 12px, #EDF5F0 12px, #EDF5F0 24px);
+  border: 1.5px dashed #9CC3AF;
+  color: #4C6B5C;
+}
+
+.ph-block-dark {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1.5px dashed rgba(255, 255, 255, 0.35);
+  color: #D6EBE1;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.35s ease both;
+}
+
+/* Focus ring matching the draft's form styling */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--g4);
+  outline-offset: 1px;
+  border-color: var(--g6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
